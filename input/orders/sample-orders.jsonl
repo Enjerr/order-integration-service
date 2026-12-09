@@ -1,0 +1,3 @@
+{"id":"BATCH-1001","cliente":"Acme Corp","importe":1250.50,"tipo":"PRIORITY"}
+{"id":"BATCH-1002","cliente":"Globex Iberia","importe":340.00,"tipo":"STANDARD"}
+{"id":"BATCH-1003","cliente":"Initech Solutions","importe":890.75,"tipo":"PRIORITY"}
